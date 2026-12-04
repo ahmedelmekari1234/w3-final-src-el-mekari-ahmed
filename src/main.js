@@ -7,7 +7,16 @@ import "./gsap.js"
 import '@fontsource/anton';
 import '@fontsource/barlow-condensed';
 import { setupAnimations } from "./gsap.js"
-import "./header.js"
+
+// Thème : on remet le choix sauvegardé, puis on le sauvegarde à chaque clic
+const themeToggle = document.querySelector(".theme-controller")
+
+if (themeToggle) {
+  themeToggle.checked = localStorage.getItem("theme") === "dark"
+  themeToggle.addEventListener("change", () => {
+    localStorage.setItem("theme", themeToggle.checked ? "dark" : "light")
+  })
+}
 
 document.querySelector('#app').innerHTML = `
 <section id="center">
@@ -67,3 +76,19 @@ setupCounter(document.querySelector("#counter"))
 
 setupCounter(document.querySelector("#counter"))
 setupAnimations()
+
+
+// NAVBAR BUTTONS 
+// Au chargement de la page : restaurer le thème sauvegardé
+if (localStorage.getItem("theme") === "wireframe") {
+  interrupteur.checked = true
+}
+
+// Au changement de l'interrupteur : sauvegarder le thème choisi
+interrupteur.addEventListener("change", () => {
+  if (interrupteur.checked) {
+    localStorage.setItem("theme", "wireframe")
+  } else {
+    localStorage.setItem("theme", "black")
+  }
+})

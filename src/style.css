@@ -1,5 +1,7 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: light --default, dark;
+}
 
 /* Styles du template Vite, placés dans la couche base pour que les classes Tailwind et daisyUI restent prioritaires */
 @layer base {
@@ -298,5 +300,18 @@
       right: 0;
       border-right-color: var(--border);
     }
+  }
+}
+
+/* Les couleurs suivent le thème daisyUI (clair / sombre) au lieu du style du template Vite */
+@layer base {
+  :root {
+    background: var(--color-base-100);
+    color: var(--color-base-content);
+  }
+
+  h1,
+  h2 {
+    color: var(--color-base-content);
   }
 }
