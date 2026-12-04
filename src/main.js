@@ -15,12 +15,4 @@ if (themeToggle) {
 
 setupAnimations()
 
-
-// Au chargement de la page : restaurer le thème sauvegardé
-if (localStorage.getItem("theme") === "wireframe") {
-  interrupteur.checked = true
-}
-
-
-
-// SON 
+// SON
