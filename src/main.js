@@ -3,9 +3,11 @@ import heroImg from "./assets/hero.png"
 import javascriptLogo from "./assets/javascript.svg"
 import viteLogo from "./assets/vite.svg"
 import { setupCounter } from "./counter.js"
-import { gsap } from "gsap"
+import "./gsap.js"
 import '@fontsource/anton';
 import '@fontsource/barlow-condensed';
+import { setupAnimations } from "./gsap.js"
+import "./header.js"
 
 document.querySelector('#app').innerHTML = `
 <section id="center">
@@ -61,3 +63,7 @@ document.querySelector('#app').innerHTML = `
 `
 
 setupCounter(document.querySelector("#counter"))
+
+
+setupCounter(document.querySelector("#counter"))
+setupAnimations()

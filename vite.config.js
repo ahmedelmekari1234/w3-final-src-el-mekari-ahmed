@@ -1,11 +1,18 @@
+import { resolve } from "node:path"
 import { defineConfig } from "vite"
 import tailwindcss from "@tailwindcss/vite"
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "./",
   plugins: [tailwindcss()],
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: "serve",
+  build: {
+    rolldownOptions: {
+      input: {
+        main: resolve(import.meta.dirname, "index.html"),
+        jeu: resolve(import.meta.dirname, "jeu.html"),
+        contact: resolve(import.meta.dirname, "contact.html"),
+      },
+    },
   },
 })
