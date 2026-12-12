@@ -4,7 +4,7 @@ import '@fontsource/barlow-condensed';
 import { setupAnimations } from "./gsap.js"
 
 // Thème : on remet le choix sauvegardé, puis on le sauvegarde à chaque clic
-const themeToggle = document.querySelector(".theme-controller")
+const themeToggle = document.querySelector("#themeToggle")
 
 if (themeToggle) {
   themeToggle.checked = localStorage.getItem("theme") === "dark"
@@ -16,3 +16,34 @@ if (themeToggle) {
 setupAnimations()
 
 // SON
+
+import clicSon from "./assets/audio/zenless-zone-zero-confirm2.mp3"
+
+const son = new Audio(clicSon)
+son.volume = 0.2   // volume du clic : de 0 (muet) à 1 (max). Claude m'a aidé pour cette ligne.
+
+document.addEventListener("click", () => {
+  son.currentTime = 0
+  son.play()
+})
+
+
+// Enlever ou Mettre le son 
+import sonAmbiant from "./assets/audio/zenless-zone-zero-son-ambiant.mp3"
+
+const sonBackground = new Audio(sonAmbiant)
+sonBackground.loop = true      // la musique recommence quand elle se termine
+sonBackground.volume = 0.3     // plus bas que le bruitage de clic
+
+// Le bouton son du header (la case à cocher avec l'id soundToggle)
+const buttonMusic = document.querySelector("#soundToggle")
+
+// Quand on coche la case : on joue la musique. Quand on la décoche : on la met en pause.
+// Claude a corrigé ce code (sélecteur, addEventListener et play/pause).
+buttonMusic.addEventListener("change", () => {
+  if (buttonMusic.checked) {
+    sonBackground.play()
+  } else {
+    sonBackground.pause()
+  }
+})

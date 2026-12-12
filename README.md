@@ -29,5 +29,12 @@ Note : une question a été posée sur la qualité de l'image de fond. Elle éta
   Fichiers créés : `apercu-zzz.html` (la mise en page) et `src/apercu-zzz.js` (les animations GSAP).
   Ce que la page utilise :
 
+### 12 décembre 2026 : image de fond de la section Lancement
+
+- Demande à l'IA : « put the image 1 as background of the lancement ». L'IA a ajouté dans la section Lancement une `<img>` en `absolute inset-0 object-cover` (`01.jpg`) et un voile noir `bg-black/60` pour garder le texte lisible.
+  Fichier touché : `index.html`.
+
+- Demande à l'IA : « so how should it be just fix what i did now » (bouton de la musique d'ambiance). J'avais écrit l'import du mp3, le `new Audio` et une première version du bouton. L'IA a corrigé le sélecteur (`#soundToggle` au lieu de `#theme-controller`), a sorti la fonction du `querySelector` pour en faire un `addEventListener("change", ...)`, a remplacé `play(sonAmbiant)` par `sonBackground.play()` / `.pause()` et a ajouté `loop` et `volume`. Elle a aussi mis des `id` (`themeToggle`, `soundToggle`, `boutonInstaller`) dans les 3 pages HTML.
+  Fichiers touchés : `src/main.js`, `index.html`, `jeu.html`, `contact.html`, `src/gsap.js`.
 
 
