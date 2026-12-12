@@ -7,7 +7,7 @@
     <title>w3-final-src-el-mekari-ahmed</title>
   </head>
   <body>
-    <header>
+    <header class="absolute inset-x-0 top-0 z-10">
            
 
       <div class="navbar bg-base-100 shadow-sm">
@@ -90,15 +90,15 @@
     <main>
     <!-- HERO : l'image est le premier enfant, donc elle est dessinée en dessous.
          daisyUI met tous les enfants de .hero dans la même case de grille (ils se superposent). -->
-    <section class="hero min-h-screen overflow-hidden bg-black">
-      <img src="./src/assets/images/accueil/zenless-zone-zero-accueil-hero-background.webp"
+    <section class="hero relative h-dvh overflow-hidden bg-black">
+      <img src="./src/assets/images/accueil/15.jpg"
            alt="image de zenless zone zero officiel"
-           class="hero-bg h-full w-full object-cover">
+           class="hero-bg absolute inset-0 h-full w-full object-cover">
 
 
-      <div class="hero-content flex-col text-center text-white">
+      <div class="hero-content absolute top-[15%] mt-10 left-[10%] flex-col items-start p-0 text-left text-black">
         <!-- Chaque mot dans un <span> pour que GSAP puisse les animer un par un -->
-        <h1 class="hero-title font-['Anton'] text-6xl md:text-8xl bg-linear-to-r text-white">
+        <h1 id="accueilTitle" class="hero-title font-['Anton'] text-[clamp(2rem,4.5vw,4rem)] text-black bg-sky-400 px-4 py-1 -skew-x-6 shadow-[8px_8px_0_0_#000]">
           <span class="inline-block">ZENLESS</span>
           <span class="inline-block">ZONE</span>
           <span class="inline-block">ZERO</span>
@@ -106,10 +106,23 @@
 
         <!-- Barre jaune style ZZZ -->
 
-        <p class="hero-subtitle font-['Barlow_Condensed'] text-2xl md:text-3xl uppercase tracking-widest">
+        <p class="hero-subtitle font-['Barlow_Condensed'] text-[clamp(0.875rem,1.4vw,1.375rem)] uppercase tracking-widest font-bold text-black bg-sky-400 px-3 py-0.5 -skew-x-6 shadow-[5px_5px_0_0_#000]">
           Nouvelle Eridu vous attend
         </p>
       </div>
+
+      <!-- Bouton installer : en haut à droite, à la même hauteur que le titre -->
+      <div id="installer" class="absolute top-[15%] mt-10 right-[10%]">
+        <a href="https://zenless.hoyoverse.com/en-us/main"
+           class="hero-cta btn -skew-x-6 border-0 bg-white font-['Barlow_Condensed'] text-[clamp(0.875rem,1.4vw,1.25rem)] font-bold uppercase tracking-widest text-black shadow-lg transition hover:scale-105 hover:bg-gray-200">
+          Installer maintenant
+        </a>
+      </div>
+    </section>
+
+    <!-- LANCEMENT : date de sortie, plateformes et widget itch.io -->
+    <section id="lancement" class="bg-base-200 px-6 py-16 text-base-content">
+      <h2 class="text-center font-['Anton'] text-[clamp(2rem,4.5vw,3.5rem)] uppercase">Lancement</h2>
     </section>
     </main>
 
