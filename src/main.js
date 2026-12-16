@@ -4,6 +4,11 @@ import '@fontsource/barlow-condensed';
 import { setupAnimations } from "./gsap.js"
 import "./contact.js"
 
+// ICÔNES (Lucide) : createIcons remplace chaque <i data-lucide="nom"> par l'icône en SVG
+import { createIcons, Volume2, VolumeX, Sun, Moon } from "lucide"
+
+createIcons({ icons: { Volume2, VolumeX, Sun, Moon } })
+
 // Thème : on remet le choix sauvegardé, puis on le sauvegarde à chaque clic
 const themeToggle = document.querySelector("#themeToggle")
 
@@ -58,7 +63,7 @@ if (document.querySelector("#galerie")) {
   const lightbox = new PhotoSwipeLightbox({
     gallery: "#galerie",   // le conteneur de la galerie
     children: "a",         // les liens à l'intérieur
-    pswpModule: PhotoSwipe, // le core
+    pswpModule: PhotoSwipe, // le module principal
   })
 
   lightbox.init()
