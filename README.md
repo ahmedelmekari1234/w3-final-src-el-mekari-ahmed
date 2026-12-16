@@ -84,3 +84,7 @@ Fichier touché : `jeu.html`.
 - **`object-contain` : le logo entre au complet dans sa case, sans être déformé. Partie importante que j'avais manquée dans ce projet, et que je comprends maintenant.** 
 
 
+
+### Extra
+
+Claude m'a aidé à corriger une valeur de temps en temps dans les animations GSAP. J'ai tout noté dans les commentaires.
