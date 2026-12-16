@@ -73,4 +73,22 @@ export function setupAnimations() {
     ease: "back.out(1.7)",     // même effet "pop" que le titre
     stagger: 0.2,              // chaque boîte démarre 0,2 s après la précédente
   })
+
+
+
+    const parcours = gsap.timeline({
+      defaults: { duration: 1, ease: "power2.out" },
+      scrollTrigger: {
+        trigger: "#parcours",
+        start: "top top",
+        end: "+=3000",
+        pin: true,
+        scrub: 1,
+      },
+    })
+    parcours.from("#zoneCarte1, #zoneCarte2, #zoneVille, #plusEncore", {
+      opacity: 0,    // part invisible
+      y: 50,         // part 50 px plus bas, puis monte
+      stagger: 1     // une boîte après l'autre
+    })
 }
