@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Le jeu – Zenless Zone Zero</title>
   </head>
-  <body>
+  <body class="flex min-h-screen flex-col">
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <!-- GAUCHE : menu mobile (☰) + logo -->
@@ -113,7 +113,7 @@
       </div>
     </header>
 
-    <main>
+    <main class="flex-1">
       <h1 class="mt-8 font-['Anton'] text-5xl text-center md:text-7xl">
         ZENLESS ZONE ZERO : APERÇU DU JEU
       </h1>
@@ -217,9 +217,9 @@
         </div>
 
         <figure class="md:mt-44 md:self-center">
-          <video src="./src/assets/video/zzz-video-header-01.mp4" autoplay loop muted 
+          <video src="./src/assets/video/controles-zenless-zone-zero.mp4" autoplay loop muted controls 
                  class="aspect-video w-full rounded-box object-cover shadow-lg"></video>
-          <figcaption class="mt-2 text-sm opacity-60">Les contrôles en action</figcaption>
+          <figcaption class="mt-2 text-sm opacity-60">Démonstration des contrôles en direct dans Zenless Zone Zero par Ahmed </figcaption>
         </figure>
       </section>
 
@@ -239,7 +239,7 @@
             <img src="./src/assets/images/jeu/jeu-zone/zenless-zone-personnage.png" alt="Personnage dans la ville" loading="lazy" class="h-full w-full object-cover">
           </figure>
 
-          <div class="parcours-jeu flex aspect-video items-center justify-center rounded-box ">
+          <div class="parcours-jeu flex aspect-video items-center justify-center rounded-box border-2">
             <p class="font-['Anton'] text-4xl uppercase">ET PLUS ENCORE!</p>
           </div>
         </div>

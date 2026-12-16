@@ -27,3 +27,34 @@ note: J'avais demandé à l'IA de l'ajouter, car j'étais entrain de réduire en
 
 - Rappel de l'IA Claude : l'IA m'a rappelé comment faire un son (importer le fichier mp3, créer un `new Audio(...)`, puis appeler `.play()` dans un `addEventListener`)
 
+
+
+### 16 décembre 2026 : footer en bas de page
+
+- Demande à l'IA (Claude Sonnet 5.5) : « make all the footers down ». Sur une page avec peu de contenu (Contact), le footer se retrouvait au milieu de l'écran. L'IA a ajouté `flex min-h-screen flex-col` sur le `<body>` et `flex-1` sur le `<main>`.
+  Fichiers touchés : `index.html`, `jeu.html`, `contact.html`.
+
+1. `min-h-screen` : la page est au moins aussi haute que l'écran.
+2. `flex flex-col` : le header, le main et le footer sont empilés de haut en bas.
+3. `flex-1` : le main prend tout l'espace restant, ce qui pousse le footer en bas.
+
+Références : [min-height](https://tailwindcss.com/docs/min-height), [display flex](https://tailwindcss.com/docs/display#flex), [flex-direction](https://tailwindcss.com/docs/flex-direction), [flex](https://tailwindcss.com/docs/flex).
+
+### 15 et 16 décembre 2026 : autres utilisations de flex (page Jeu)
+
+- Demande à l'IA (Claude Sonnet 5.5) : « replace each line with different icon » (section Les contrôles). Chaque `<h3>` utilise `flex items-center gap-3` pour placer l'icône à côté du titre.
+  Fichier touché : `jeu.html`.
+
+1. `flex` : l'icône et le titre sont sur la même ligne.
+2. `items-center` : ils sont centrés l'un par rapport à l'autre, à la verticale.
+3. `gap-3` : un espace entre l'icône et le texte.
+
+Références : [display flex](https://tailwindcss.com/docs/display#flex), [align-items](https://tailwindcss.com/docs/align-items), [gap](https://tailwindcss.com/docs/gap).
+
+- Demande à l'IA : « why is the text not going in the middle » (boîte « ET PLUS ENCORE! » de la section Le parcours du joueur). La boîte utilise `flex items-center justify-center`.
+  Fichier touché : `jeu.html`.
+
+1. `justify-center` : centre le texte à l'horizontale.
+2. `items-center` : centre le texte à la verticale.
+
+Références : [justify-content](https://tailwindcss.com/docs/justify-content), [align-items](https://tailwindcss.com/docs/align-items).
