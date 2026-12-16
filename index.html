@@ -25,16 +25,16 @@
             </ul>
           </div>
           <a href="index.html" class="btn btn-ghost h-auto">
-            <img src="/src/assets/images/accueil/zzz-logo.svg" alt="logo" class="h-17 w-auto">
+            <img src="/src/assets/images/logo/zzz-logo.svg" alt="logo" class="h-17 w-auto">
           </a>
         </div>
 
         <!-- MILIEU : liens (grand écran seulement) -->
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1 gap-1">
-            <li><a href="index.html" class="menu-active">Accueil</a></li>
-            <li><a href="jeu.html">Jeu</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html" class="menu-active w-28 justify-center">Accueil</a></li>
+            <li><a href="jeu.html" class="w-28 justify-center">Jeu</a></li>
+            <li><a href="contact.html" class="w-28 justify-center">Contact</a></li>
           </ul>
         </div>
 
@@ -91,14 +91,14 @@
     <!-- HERO : l'image est le premier enfant, donc elle est dessinée en dessous.
          daisyUI met tous les enfants de .hero dans la même case de grille (ils se superposent). -->
     <section class="hero relative h-dvh overflow-hidden bg-black">
-      <img src="./src/assets/images/accueil/15.jpg"
+      <img src="./src/assets/images/accueil/accueil-hero-photo.webp"
            alt="image de zenless zone zero officiel"
            class="hero-bg absolute inset-0 h-full w-full object-cover">
 
 
-      <div class="hero-content relative mt-60 self-start p-0 text-center text-black">
+      <div class="hero-content relative mt-40 self-start  text-center text-black">
         <!-- Chaque mot dans un <span> pour que GSAP puisse les animer un par un -->
-        <h1 id="accueilTitle" class="hero-title font-['Anton'] text-5xl text-center text-black bg-sky-400 px-4 py-1 md:text-7xl">
+        <h1 id="accueilTitle" class="hero-title font-['Anton'] text-6xl text-center text-black bg-sky-400 px-4 py-1 md:text-8xl">
           <span class="inline-block">ZENLESS</span>
           <span class="inline-block">ZONE</span>
           <span class="inline-block">ZERO</span>
@@ -108,7 +108,7 @@
       <!-- Sous-titre au centre de l'écran : absolute + top/left à 50 % + -translate pour centrer vraiment
            (sans le translate, c'est le coin du texte qui serait au centre). max(50%,20rem) garde le sous-titre
            sous le titre quand l'écran est peu haut. Claude m'a aidé pour cette partie. -->
-      <p class="hero-subtitle absolute top-[max(50%,20rem)] left-1/2 -translate-x-1/2 -translate-y-1/2 max-w-[90%] text-center font-['Anton'] text-[clamp(1.5rem,3.5vw,3rem)] leading-tight uppercase tracking-wide text-black">
+      <p class="hero-subtitle relative self-end mb-28 max-w-[90%] text-center font-['Anton'] text-[clamp(1.25rem,2.5vw,2rem)] leading-tight uppercase tracking-wide text-balance bg-black/70 p-6 text-white">
         L'amour du créateur a des limites. Version 3.4 disponible!
       </p>
 
@@ -125,7 +125,7 @@
     <section id="lancement" class="relative overflow-hidden bg-black px-6 py-16 text-white">
       <!-- Image de fond : même technique que le hero (absolute + object-cover). Le voile noir (bg-black/60)
            assombrit l'image pour que le texte reste lisible. Claude m'a aidé pour cette partie. -->
-      <img src="./src/assets/images/accueil/01.jpg" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover" />
+      <img src="./src/assets/images/accueil/accueil-lancement-photo.webp" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover" />
       <div class="absolute inset-0 bg-black/60"></div>
 
       <h2 id="lancementTitle" class="relative text-center text-white font-['Anton'] text-[clamp(2rem,4.5vw,3.5rem)] uppercase">Lancement</h2>
