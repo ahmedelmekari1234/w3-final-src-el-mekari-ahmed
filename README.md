@@ -58,3 +58,16 @@ Références : [display flex](https://tailwindcss.com/docs/display#flex), [align
 2. `items-center` : centre le texte à la verticale.
 
 Références : [justify-content](https://tailwindcss.com/docs/justify-content), [align-items](https://tailwindcss.com/docs/align-items).
+
+### 16 décembre 2026 : titre de l'Accueil au milieu
+
+- Demande à l'IA (Claude Sonnet 5.5) : « put the title for accueil in the middle same thing as others ». L'IA a changé les classes du bloc `hero-content` et du `<h1>` pour centrer le titre et enlever l'effet penché.
+  Fichier touché : `index.html`.
+
+1. `.hero` de daisyUI : il centre déjà son contenu, donc pas besoin de `left-[10%]`.
+2. `self-start` : place le bloc en haut plutôt qu'au milieu de l'image.
+3. `mt-60` : descend le titre sous le bouton « Installer ».
+4. `relative` : le titre reste dessiné par-dessus l'image de fond.
+5. `text-center` : centre les mots, comme les titres des autres pages.
+
+Références : [text-align](https://tailwindcss.com/docs/text-align), [align-self](https://tailwindcss.com/docs/align-self), [margin](https://tailwindcss.com/docs/margin), [position](https://tailwindcss.com/docs/position).
