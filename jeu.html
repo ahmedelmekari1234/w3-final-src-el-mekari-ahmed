@@ -174,7 +174,7 @@
           <h3 class="mt-10 font-['Anton'] text-4xl uppercase md:text-4xl">Les contrôles</h3>
 
           <h3 class="mt-5 flex items-center gap-3 font-['Anton'] text-xl uppercase">
-            <img src="./src/assets/images/icon-jeu/icon-attack-normal.webp" alt="" class="h-9 w-9 object-contain [clip-path:circle(42%)]">
+            <img src="./src/assets/images/jeu/icon-jeu/icon-attack-normal.webp" alt="" class="h-9 w-9 object-contain [clip-path:circle(42%)]">
             Attaque normale
           </h3>
           <p class="mt-4">
@@ -182,7 +182,7 @@
           </p>
 
           <h3 class="mt-5 flex items-center gap-3 font-['Anton'] text-xl uppercase">
-            <img src="./src/assets/images/icon-jeu/Icon-attack-special.webp" alt="" class="h-9 w-9 object-contain">
+            <img src="./src/assets/images/jeu/icon-jeu/Icon-attack-special.webp" alt="" class="h-9 w-9 object-contain">
             Attaque spéciale 
           </h3>
           <p class="mt-4">
@@ -190,7 +190,7 @@
           </p>
 
             <h3 class="mt-5 flex items-center gap-3 font-['Anton'] text-xl uppercase">
-            <img src="./src/assets/images/icon-jeu/icon-changement.webp" alt="" class="h-9 w-9 object-contain">
+            <img src="./src/assets/images/jeu/icon-jeu/icon-changement.webp" alt="" class="h-9 w-9 object-contain">
             Le changement / La parade
           </h3>
           <p class="mt-4">
@@ -198,7 +198,7 @@
           </p>
 
             <h3 class="mt-5 flex items-center gap-3 font-['Anton'] text-xl uppercase">
-            <img src="./src/assets/images/icon-jeu/icon-dodge.webp" alt="" class="h-9 w-9 object-contain">
+            <img src="./src/assets/images/jeu/icon-jeu/icon-dodge.webp" alt="" class="h-9 w-9 object-contain">
             L'esquive
           </h3>
           <p class="mt-4">
@@ -206,7 +206,7 @@
           </p>
 
             <h3 class="mt-5 flex items-center gap-3 font-['Anton'] text-xl uppercase">
-            <img src="./src/assets/images/icon-jeu/icon-ultime.webp" alt="" class="h-9 w-9 object-contain">
+            <img src="./src/assets/images/jeu/icon-jeu/icon-ultime.webp" alt="" class="h-9 w-9 object-contain">
             L'ultime
           </h3>
           <p class="mt-4">
@@ -223,15 +223,25 @@
         </figure>
       </section>
 
-      <section
-        id="parcours"
-        class="mx-auto grid max-w-6xl items-start gap-10 px-6 py-16 md:grid-cols-2"
-      >
-        <div>
-          <h3 class="mt-10 font-['Anton'] text-4xl uppercase md:text-4xl">Le parcours du joueur</h3>
-          <p class="mt-4">
-            Les différentes zones du jeu.
-          </p>
+      <section id="parcours" class="mx-auto max-w-6xl px-6 py-16">
+        <h3 class="mt-10 font-['Anton'] text-4xl uppercase md:text-4xl">Le parcours du joueur</h3>
+        <div class="mt-10 grid gap-10 md:grid-cols-2">
+
+          <figure class="parcours-jeu relative aspect-video overflow-hidden rounded-box border-2 border-base-content/30 shadow-xl">
+            <img src="./src/assets/images/jeu/jeu-zone/zenless-menu-zone1.png" alt="Menu des zones : Sixième rue et autres" loading="lazy" class="h-full w-full object-cover">
+          </figure>
+
+          <figure class="parcours-jeu relative aspect-video overflow-hidden rounded-box border-2 border-base-content/30 shadow-xl">
+            <img src="./src/assets/images/jeu/jeu-zone/zenless-menu-zone2.png" alt="Menu des zones : place Lumina et autres" loading="lazy" class="h-full w-full object-cover">
+          </figure>
+
+          <figure class="parcours-jeu relative aspect-video overflow-hidden rounded-box border-2 border-base-content/30 shadow-xl">
+            <img src="./src/assets/images/jeu/jeu-zone/zenless-zone-personnage.png" alt="Personnage dans la ville" loading="lazy" class="h-full w-full object-cover">
+          </figure>
+
+          <div class="parcours-jeu flex aspect-video items-center justify-center rounded-box ">
+            <p class="font-['Anton'] text-4xl uppercase">ET PLUS ENCORE!</p>
+          </div>
         </div>
       </section>
     </main>
