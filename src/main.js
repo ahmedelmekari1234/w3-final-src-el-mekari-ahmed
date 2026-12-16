@@ -2,6 +2,7 @@ import "./style.css"
 import '@fontsource/anton';
 import '@fontsource/barlow-condensed';
 import { setupAnimations } from "./gsap.js"
+import "./contact.js"
 
 // Thème : on remet le choix sauvegardé, puis on le sauvegarde à chaque clic
 const themeToggle = document.querySelector("#themeToggle")
@@ -48,4 +49,17 @@ buttonMusic.addEventListener("change", () => {
   }
 })
 
-import "./galerie.js"
+// GALERIE (PhotoSwipe)
+import PhotoSwipeLightbox from "photoswipe/lightbox"
+import PhotoSwipe from "photoswipe"
+import "photoswipe/style.css"
+
+if (document.querySelector("#galerie")) {
+  const lightbox = new PhotoSwipeLightbox({
+    gallery: "#galerie",   // le conteneur de la galerie
+    children: "a",         // les liens à l'intérieur
+    pswpModule: PhotoSwipe, // le core
+  })
+
+  lightbox.init()
+}

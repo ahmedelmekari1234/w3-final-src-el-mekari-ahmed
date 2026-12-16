@@ -84,7 +84,28 @@
 
     
     <main>
-    <h1 class="font-['Anton'] text-5xl text-center">ZENLESS ZONE ZERO</h1> 
+      <h1 class="mt-8 font-['Anton'] text-5xl text-center md:text-7xl">Contact</h1>
+
+      <form id="formulaire-contact" class="mx-auto flex max-w-xl flex-col gap-4 px-6 py-16">
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+        </label>
+
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+        </label>
+
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea name="message" placeholder="Message" class="textarea h-40 w-full" required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+
+        <div id="retour-envoi" role="alert"></div>
+      </form>
     </main>
 
     <footer class="footer footer-center bg-base-200 text-base-content p-6">
