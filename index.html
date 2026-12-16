@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src-el-mekari-ahmed</title>
+    <title>Accueil – Zenless Zone Zero</title>
   </head>
   <body>
     <header class="absolute inset-x-0 top-0 z-10">
@@ -106,8 +106,9 @@
       </div>
 
       <!-- Sous-titre au centre de l'écran : absolute + top/left à 50 % + -translate pour centrer vraiment
-           (sans le translate, c'est le coin du texte qui serait au centre). Claude m'a aidé pour cette partie. -->
-      <p class="hero-subtitle absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 max-w-[90%] text-center font-['Anton'] text-[clamp(1.5rem,3.5vw,3rem)] leading-tight uppercase tracking-wide text-black">
+           (sans le translate, c'est le coin du texte qui serait au centre). max(50%,20rem) garde le sous-titre
+           sous le titre quand l'écran est peu haut. Claude m'a aidé pour cette partie. -->
+      <p class="hero-subtitle absolute top-[max(50%,20rem)] left-1/2 -translate-x-1/2 -translate-y-1/2 max-w-[90%] text-center font-['Anton'] text-[clamp(1.5rem,3.5vw,3rem)] leading-tight uppercase tracking-wide text-black">
         L'amour du créateur a des limites. Version 3.4 disponible!
       </p>
 
@@ -149,6 +150,8 @@
 
       </div>
     </section>
+
+    
     </main>
 
 

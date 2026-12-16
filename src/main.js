@@ -47,3 +47,5 @@ buttonMusic.addEventListener("change", () => {
     sonBackground.pause()
   }
 })
+
+import "./galerie.js"
