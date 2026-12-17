@@ -28,7 +28,6 @@ if (formulaire) {
         retour.className = "alert alert-success"
         retour.textContent = "Merci ! Votre message a bien été envoyé."
         formulaire.reset()
-        // + son, animation 🤷
       })
       .catch((erreur) => {
         console.error("EmailJS :", erreur.status, erreur.text || erreur)

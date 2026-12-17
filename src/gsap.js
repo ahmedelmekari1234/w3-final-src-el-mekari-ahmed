@@ -1,11 +1,10 @@
 import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin"
-import { SplitText } from "gsap/SplitText"
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin"
 
 // Un plugin GSAP doit être enregistré une seule fois avant d'être utilisé
-gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin, SplitText, DrawSVGPlugin)
+gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin, DrawSVGPlugin)
 
 export function setupAnimations() {
 
