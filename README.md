@@ -1,14 +1,40 @@
-# w3-final-src-el-mekari-ahmed
+# Zenless Zone Zero : site de présentation
 
-Projet final, Web 3 (582-311). Site étudiant sur Zenless Zone Zero, fait avec Vite, Tailwind CSS, daisyUI et GSAP.
+Projet final, Web 3 (582-311). Site étudiant de trois pages sur Zenless Zone Zero.
 
-**Jeu :** Zenless Zone Zero
-**Site en ligne (GitHub Pages) :** https://ahmedelmekari1234.github.io/w3-final-src-el-mekari-ahmed/
+- **Jeu :** Zenless Zone Zero
+- **Site en ligne (GitHub Pages) :** [À REMPLACER : lien du site en ligne]
+
+## Pages
+
+- **Accueil** (`index.html`) : image d'ouverture, bouton « Installer » et section Lancement (date de sortie, plateformes).
+- **Jeu** (`jeu.html`) : concept, galerie d'images, contrôles, vidéos de démonstration et parcours du joueur.
+- **Contact** (`contact.html`) : formulaire envoyé avec EmailJS.
+
+## Technologies
+
+- Vite (JavaScript sans framework)
+- Tailwind CSS et daisyUI (thèmes clair et sombre)
+- GSAP : ScrollTrigger, ScrambleText et DrawSVG
+- PhotoSwipe (galerie, fonctionnalité supplémentaire)
+- EmailJS, Lucide (icônes) et Fontsource (Anton, Barlow Condensed)
+
+## Lancer le projet
+
+```bash
+npm install
+npm run dev      # serveur de développement
+npm run build    # site final dans dist/
+```
+
+## Crédits
+
+Projet étudiant réalisé dans le programme Techniques d'intégration multimédia du Collège Montmorency. Non affilié aux titulaires des droits. Zenless Zone Zero et ses médias appartiennent à HoYoverse.
 
 ## IA
 
-Depuis la remise de ce journal et maintenant, l'IA a été utilisée.
-IA utilisée : Claude (Anthropic), modèle Claude Opus 5.5.
+Entre la remise de mon journal et aujourd'hui, j'ai utilisé l'IA.
+IA utilisée : Claude (Anthropic), modèles Claude Opus 5.5 et Claude Sonnet 5.5.
 
 **`flex` et `grid` : ma plus grosse difficulté.**
 
@@ -23,10 +49,6 @@ IA utilisée : Claude (Anthropic), modèle Claude Opus 5.5.
 
 
 ### 12 décembre 2026 : image de fond de la section Lancement
-
-- Demande à l'IA : « put the image 1 as background of the lancement ». L'IA a ajouté dans la section Lancement une `<img>` en `absolute inset-0 object-cover` (`01.jpg`) et un voile noir `bg-black/60` pour garder le texte lisible.
-  Fichier touché : `index.html`.
-note: J'avais demandé à l'IA de l'ajouter, car j'étais entrain de réduire en taille des fichiers. Cela m'a fait gagner du temps. Je sais comment mettre une image en arrière plan, mais l'IA m'a donné une classe, `inset-0`, qui colle l'image aux quatre bords de la section (haut, droite, bas, gauche) pour qu'elle la couvre au complet. C'est vraiment le nombre de tache le problème. 
 
 - Rappel de l'IA Claude : l'IA m'a rappelé comment faire un son (importer le fichier mp3, créer un `new Audio(...)`, puis appeler `.play()` dans un `addEventListener`)
 
@@ -93,15 +115,29 @@ Fichier touché : `jeu.html`.
 IA utilisée : Claude Sonnet 5.5 (Anthropic).
 
 - **Nettoyage du code** (demande : « check out if anything isnt readable etc »). L'IA a relu mon projet et m'a donné une liste de problèmes. Ensuite, elle a nettoyé :
-  - `src/gsap.js` : les animations GSAP ont été faites **en équipe**, l'IA n'a pas créé les animations. Elle a seulement nettoyé le fichier : chaque animation est dans un `if` pour ne jouer que sur sa page (plus d'avertissements dans la console), l'indentation et deux commentaires faux ont été corrigés.
+  - `src/gsap.js` : j'ai fait les animations GSAP avec l'aide de Claude (les endroits sont notés dans les commentaires). Pendant ce nettoyage, l'IA n'a pas créé d'animation. Elle a seulement nettoyé le fichier : chaque animation est dans un `if` pour ne jouer que sur sa page (plus d'avertissements dans la console), l'indentation et deux commentaires faux ont été corrigés.
   - `jeu.html`, `index.html`, `contact.html` : corrections du français (« ET PLUS ENCORE ! », « Cliquez ici », majuscules, espaces en trop) et du texte alternatif du logo. J'avais demandé : « fix les défauts du texte ».
   - Fichiers en double et inutilisés supprimés (images `zone-carte` en double, SVG « Merci » inutilisé, dossier `video` vide).
-- **EmailJS** (demande : « pk contact ne marche pas »). Le code EmailJS (`src/contact.js`) m'a été **donné par le professeur**. L'IA ne l'a pas écrit : elle m'a seulement aidé à trouver l'erreur, qui était un mauvais Template ID (`template_yexuwlh` est le bon). Elle a ajouté une ligne `console.error` pour voir l'erreur.
+-
 - **Son sauvegardé** (demande : « jai pas réussi a faire en sorte que ca sauvegarde »). L'IA a écrit le code dans `src/main.js` qui garde le choix du son et la position de la musique avec `localStorage`, comme je le fais déjà pour le thème.
 - **Galerie en ligne** : l'IA a trouvé que le zoom PhotoSwipe serait cassé sur GitHub Pages et a ajouté quelques lignes dans `src/main.js` pour corriger les liens.
-- **Vidéos** (demande : « put the 2 videos with figure saying... ») : l'IA a modifié `jeu.html` pour mettre les deux vidéos et retiré `autoplay`.
-  Fichiers touchés : `src/gsap.js`, `src/main.js`, `src/contact.js`, `jeu.html`, `index.html`, `contact.html`, `README.md`.
+- **Logo en mode sombre** L'IA a ajouté la classe `logo-lien` sur le lien du logo dans les 3 pages et une règle CSS dans `src/style.css` : `:root:has(.theme-controller:checked) .logo-lien` met le fond blanc quand la case du thème sombre est cochée. Elle n'a pas utilisé la classe Tailwind `dark:` parce que `dark:` suit le réglage de l'ordinateur, pas mon bouton de thème daisyUI.
+  **J'ai compris et voilà le raisonnement derrière le `:root` (notion Web 2 !) :**
+  - `:root` : c'est la page entière (l'élément `<html>`).
+  - `:has(.theme-controller:checked)` : « qui contient ma case de thème cochée ». Cochée veut dire mode sombre.
+  - `.logo-lien` : le lien du logo.
+  - Ça se lit comme une phrase : « quand la page contient la case du thème cochée, le logo a un fond blanc ».
+  - Mon bouton lune/soleil est une case à cocher. Le CSS ne sait pas directement qu'on est en mode sombre, mais il peut regarder si la case est cochée.
+  Fichiers touchés : `index.html`, `jeu.html`, `contact.html`, `src/style.css`.
 
-### Extra
+### 17 décembre 2026 : vérification du projet et README
+
+IA utilisée : Claude Sonnet 5.5 (Anthropic).
+
+- **Vérification** (demandes : « check out to see if i missed anything » et « check out now all »). L'IA a comparé mon projet aux exigences du cours, l'a testé et m'a donné une liste de points à corriger. Elle n'a modifié aucun fichier.
+
+### Aide avec GSAP
 
 Claude m'a aidé à corriger une valeur de temps en temps dans les animations GSAP. J'ai tout noté dans les commentaires.
+Demande à l'IA : [À REMPLACER : ta demande]
+Fichier touché : `src/gsap.js`.

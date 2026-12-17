@@ -15,3 +15,9 @@
     color: var(--color-base-content);
   }
 }
+
+/* Thème sombre : la boîte du logo (en haut à gauche) devient blanche.
+   Le thème sombre est actif quand la case #themeToggle (.theme-controller) est cochée. */
+:root:has(.theme-controller:checked) .logo-lien {
+  background-color: white;
+}
