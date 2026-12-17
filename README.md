@@ -3,7 +3,7 @@
 Projet final, Web 3 (582-311). Site étudiant de trois pages sur Zenless Zone Zero.
 
 - **Jeu :** Zenless Zone Zero
-- **Site en ligne (GitHub Pages) :** [https://ahmedelmekari1234.github.io/zenless-zone-zero/]
+- **Site en ligne (GitHub Pages) :** https://ahmedelmekari1234.github.io/zenless-zone-zero/
 
 ## Pages
 
@@ -139,10 +139,11 @@ IA utilisée : Claude Sonnet 5.5 (Anthropic).
 ### Aide avec GSAP
 
 Claude m'a aidé à corriger une valeur de temps en temps dans les animations GSAP. J'ai tout noté dans les commentaires.
-Demande à l'IA : [À REMPLACER : ta demande]
+Demande à l'IA : [Pourquoi le code ne fonctionne pas? J'ai tout mis, mais rien fonctionne]
 Fichier touché : `src/gsap.js`.
 
 
 ### Touche finale
 
 - **Mise en ligne** : j'ai fait les changements et l'IA m'a aidé à publier le site : elle a lancé `npm run build` et mis le résultat dans le dépôt `zenless-zone-zero`.
+  **Vérification** : L'I.A ma aidé à bien tout remettre en ordre. Les doublons (fichiers, photo etc).
