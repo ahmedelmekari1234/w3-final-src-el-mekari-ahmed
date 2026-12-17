@@ -146,4 +146,4 @@ Fichier touché : `src/gsap.js`.
 ### Touche finale
 
 - **Mise en ligne** : j'ai fait les changements et l'IA m'a aidé à publier le site : elle a lancé `npm run build` et mis le résultat dans le dépôt `zenless-zone-zero`.
-  **Vérification** : L'I.A ma aidé à bien tout remettre en ordre. Les doublons (fichiers, photo etc).
+  **Vérification** : L'I.A ma aidé à bien tout remettre en ordre. Les doublons (fichiers, photo etc) et le Readme.
