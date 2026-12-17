@@ -86,6 +86,12 @@ import PhotoSwipe from "photoswipe"
 import "photoswipe/style.css"
 
 if (document.querySelector("#galerie")) {
+  // Vite ne change pas le href d'un lien <a> quand il construit le site (il change seulement le src
+  // des images). On copie donc l'adresse de l'image dans le lien, sinon le zoom est cassé en ligne.
+  document.querySelectorAll("#galerie a").forEach((lien) => {
+    lien.href = lien.querySelector("img").src
+  })
+
   const lightbox = new PhotoSwipeLightbox({
     gallery: "#galerie",   // le conteneur de la galerie
     children: "a",         // les liens à l'intérieur

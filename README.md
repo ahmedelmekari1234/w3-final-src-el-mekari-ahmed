@@ -2,6 +2,9 @@
 
 Projet final, Web 3 (582-311). Site étudiant sur Zenless Zone Zero, fait avec Vite, Tailwind CSS, daisyUI et GSAP.
 
+**Jeu :** Zenless Zone Zero
+**Site en ligne (GitHub Pages) :** https://ahmedelmekari1234.github.io/w3-final-src-el-mekari-ahmed/
+
 ## IA
 
 Depuis la remise de ce journal et maintenant, l'IA a été utilisée.
@@ -84,6 +87,20 @@ Fichier touché : `jeu.html`.
 - **`object-contain` : le logo entre au complet dans sa case, sans être déformé. Partie importante que j'avais manquée dans ce projet, et que je comprends maintenant.** 
 
 
+
+### 17 décembre 2026 : nettoyage du code et corrections
+
+IA utilisée : Claude Sonnet 5.5 (Anthropic).
+
+- **Nettoyage du code** (demande : « check out if anything isnt readable etc »). L'IA a relu mon projet et m'a donné une liste de problèmes. Ensuite, elle a nettoyé :
+  - `src/gsap.js` : les animations GSAP ont été faites **en équipe**, l'IA n'a pas créé les animations. Elle a seulement nettoyé le fichier : chaque animation est dans un `if` pour ne jouer que sur sa page (plus d'avertissements dans la console), l'indentation et deux commentaires faux ont été corrigés.
+  - `jeu.html`, `index.html`, `contact.html` : corrections du français (« ET PLUS ENCORE ! », « Cliquez ici », majuscules, espaces en trop) et du texte alternatif du logo. J'avais demandé : « fix les défauts du texte ».
+  - Fichiers en double et inutilisés supprimés (images `zone-carte` en double, SVG « Merci » inutilisé, dossier `video` vide).
+- **EmailJS** (demande : « pk contact ne marche pas »). Le code EmailJS (`src/contact.js`) m'a été **donné par le professeur**. L'IA ne l'a pas écrit : elle m'a seulement aidé à trouver l'erreur, qui était un mauvais Template ID (`template_yexuwlh` est le bon). Elle a ajouté une ligne `console.error` pour voir l'erreur.
+- **Son sauvegardé** (demande : « jai pas réussi a faire en sorte que ca sauvegarde »). L'IA a écrit le code dans `src/main.js` qui garde le choix du son et la position de la musique avec `localStorage`, comme je le fais déjà pour le thème.
+- **Galerie en ligne** : l'IA a trouvé que le zoom PhotoSwipe serait cassé sur GitHub Pages et a ajouté quelques lignes dans `src/main.js` pour corriger les liens.
+- **Vidéos** (demande : « put the 2 videos with figure saying... ») : l'IA a modifié `jeu.html` pour mettre les deux vidéos et retiré `autoplay`.
+  Fichiers touchés : `src/gsap.js`, `src/main.js`, `src/contact.js`, `jeu.html`, `index.html`, `contact.html`, `README.md`.
 
 ### Extra
 
