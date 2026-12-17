@@ -40,18 +40,44 @@ import sonAmbiant from "./assets/audio/zenless-zone-zero-son-ambiant.mp3"
 const sonBackground = new Audio(sonAmbiant)
 sonBackground.loop = true      // la musique recommence quand elle se termine
 sonBackground.volume = 0.3     // plus bas que le bruitage de clic
+sonBackground.preload = "none" // ne télécharge pas le fichier avant qu'on joue la musique
 
 // Le bouton son du header (la case à cocher avec l'id soundToggle)
 const buttonMusic = document.querySelector("#soundToggle")
 
+// Joue la musique. Le navigateur refuse de jouer un son tant que la personne n'a pas cliqué
+// sur la page : dans ce cas, on réessaie au premier clic.
+function jouerMusique() {
+  sonBackground.play().catch(() => {
+    document.addEventListener("click", () => {
+      if (buttonMusic.checked) sonBackground.play()
+    }, { once: true })
+  })
+}
+
+// Sauvegarde, comme pour le thème : on remet le choix (son / pas de son)
+// et l'endroit où la musique était rendue, pour qu'elle continue d'une page à l'autre.
+buttonMusic.checked = localStorage.getItem("son") === "on"
+sonBackground.currentTime = Number(localStorage.getItem("sonTemps")) || 0
+
+if (buttonMusic.checked) {
+  jouerMusique()
+}
+
 // Quand on coche la case : on joue la musique. Quand on la décoche : on la met en pause.
 // Claude a corrigé ce code (sélecteur, addEventListener et play/pause).
 buttonMusic.addEventListener("change", () => {
+  localStorage.setItem("son", buttonMusic.checked ? "on" : "off")
   if (buttonMusic.checked) {
-    sonBackground.play()
+    jouerMusique()
   } else {
     sonBackground.pause()
   }
+})
+
+// Juste avant de quitter la page, on note où la musique est rendue
+window.addEventListener("pagehide", () => {
+  localStorage.setItem("sonTemps", sonBackground.currentTime)
 })
 
 // GALERIE (PhotoSwipe)

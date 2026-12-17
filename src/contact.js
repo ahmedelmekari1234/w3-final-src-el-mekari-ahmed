@@ -7,7 +7,7 @@ if (formulaire) {
   emailjs.init({ publicKey: "75urQyG2SCmMc-ny4" })
 
   const SERVICE_ID = "service_hrwlpue"
-  const TEMPLATE_ID = "template_6g30ets"
+  const TEMPLATE_ID = "template_yexuwlh"
 
   const bouton = formulaire.querySelector("button[type='submit']")
   const retour = document.querySelector("#retour-envoi")
@@ -30,7 +30,8 @@ if (formulaire) {
         formulaire.reset()
         // + son, animation 🤷
       })
-      .catch(() => {
+      .catch((erreur) => {
+        console.error("EmailJS :", erreur.status, erreur.text || erreur)
         // ❌ Erreur
         retour.className = "alert alert-error"
         retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard."
